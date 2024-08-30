@@ -6,3 +6,6 @@ For developers here is a link to [A Markdown Cheatsheet](https://docs.github.com
 README [google doc](https://docs.google.com/document/d/11NKAj2TH0DbME2010PfCu9cQaaCj0bSb9O1diBhRxPc/edit). serving as wiki
 
 ![85D30BCD-5181-47D3-A8C0-98AEC7BDB50D](https://github.com/user-attachments/assets/5e11a348-7681-4d06-ab42-6c08acc6cb34)
+QR code linked to ReadME. Thinking we print a few of these and put them on tables-
+
+
